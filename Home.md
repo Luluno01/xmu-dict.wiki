@@ -6,12 +6,12 @@ A dictionary of compus life for XMU students.
 
 # Content
 
-1. [Setup](#Setup)
+1. [Setup](#setup)
     1. [Install sails.js](#install-sailsjs)
-    2. [Clone](#Clone)
+    2. [Clone](#clone)
     3. [Install Dependencies](#install-dependencies)
     4. [Run Server](#run-server)
-2. [API](#API)
+2. [API](#api)
 
 # Setup
 
