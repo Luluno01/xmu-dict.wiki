@@ -56,6 +56,12 @@ Please note that there is a slash (`/`) after `grade`.
 ]
 ```
 
+### Cache
+
+`grade/` uses "cache" to improve performance. Users can only access the cached data after logging in by sending a valid request to `grade/`. The cache expires in 12 hours (by default) and then update when the corresponding user performs a query.
+
+To change the TTL for the cache of `grade/`, you can modify `grade.cacheTTL`, which is seconds based, in the config file `/api/services/node_modules/capture/Config.js`.
+
 ### Sample
 
 #### Request
