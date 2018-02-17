@@ -4,6 +4,13 @@ Get the grade of an undergradute.
 
 Please note that there is a slash (`/`) after `grade`.
 
+## Usage
+
+|  | argument | type | details |
+|--|----------|------|---------|
+| 1|`username`|`string`| User name.|
+| 2|`password`|`string`| Password. |
+
 ## Error Codes
 
 | status | reason |
