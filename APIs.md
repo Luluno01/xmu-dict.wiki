@@ -13,3 +13,9 @@
 Get the grade of an undergradute. 
 
 See [`grade/`](https://github.com/Luluno01/xmu-dict/wiki/grade-) for more details.
+
+## elec/
+
+Get the electricity bill of a dormitory for specified time period.
+
+See [`elec/`](https://github.com/Luluno01/xmu-dict/wiki/elec) for more details.
