@@ -1,6 +1,6 @@
 # grade/
 
-Get the grade of an undergradute. 
+Get the grade of an undergradute.
 
 Please note that there is a slash (`/`) after `grade`.
 
@@ -57,7 +57,7 @@ Please note that there is a slash (`/`) after `grade`.
 
 `grade/` uses "cache" to improve performance. Users can only access the cached data after logging in by sending a valid request to `grade/`. The cache expires in 12 hours (by default) and then update when the corresponding user performs a query.
 
-To change the TTL for the cache of `grade/`, you can modify `grade.cacheTTL`, which is seconds based, in the config file `/api/services/node_modules/capture/Config.js`.
+To tune the TTL for the cache of `grade/`, you can modify `grade.cacheTTL`, which is seconds based, in the config file `/api/services/node_modules/capture/Config.js`.
 
 ## Sample
 
@@ -79,7 +79,7 @@ $.ajax({
 or
 
 ```@JavaScript
-$.get('https://example.com/grade/?username=' + username + '&password=' + password, function(data, status){
+$.get(`https://example.com/grade/?username=${username}&password=${password}`, function(data, status){
   // Do something here
 });
 ```
