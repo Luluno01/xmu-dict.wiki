@@ -12,7 +12,7 @@
 
 Get the grade of an undergradute. 
 
-See [`grade/`](https://github.com/Luluno01/xmu-dict/wiki/grade-) for more details.
+See [`grade/`](https://github.com/Luluno01/xmu-dict/wiki/grade) for more details.
 
 ## elec/
 
