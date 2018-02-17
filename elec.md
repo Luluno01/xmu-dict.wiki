@@ -1,10 +1,12 @@
-# elect/
+# elec/
 
 Get the electricity bill of a dormitory for specified time period.
 
 Please note that there is a slash (`/`) after `elec`.
 
 ## Usage
+
+Simply send a `GET` request to `elec/`. There are some required arguments as shown in the following table.
 
 | argument | type | details |
 |----------|------|---------|
