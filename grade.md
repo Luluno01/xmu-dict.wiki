@@ -6,10 +6,12 @@ Please note that there is a slash (`/`) after `grade`.
 
 ## Usage
 
-|  | argument | type | details |
-|--|----------|------|---------|
-| 1|`username`|`string`| User name.|
-| 2|`password`|`string`| Password. |
+Simply send a `GET` request to `grade/`. There are two required arguments as shown in the following table.
+
+| argument | type | details |
+|----------|------|---------|
+|`username`|`string`| User name |
+|`password`|`string`| Password |
 
 ## Error Codes
 
